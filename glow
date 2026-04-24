@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glow Acessórios</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fff8fc;
+      color: #333;
+    }
+
+    header {
+      background: #d94f8a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      margin-top: 15px;
+    }
+
+    nav button {
+      background: white;
+      color: #d94f8a;
+      border: none;
+      padding: 10px 18px;
+      margin: 5px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    nav button:hover {
+      background: #ffe4ef;
+    }
+
+    main {
+      padding: 30px;
+      text-align: center;
+    }
+
+    .pagina {
+      display: none;
+    }
+
+    .ativa {
+      display: block;
+    }
+
+    img {
+      width: 300px;
+      margin-top: 20px;
+      border-radius: 15px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 15px auto;
+      width: 300px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Glow Acessórios ✨</h1>
+    <nav>
+      <button onclick="mostrarPagina('home')">Início</button>
+      <button onclick="mostrarPagina('produtos')">Produtos</button>
+      <button onclick="mostrarPagina('contato')">Contato</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="home" class="pagina ativa">
+      <h2>Bem-vinda à Glow Acessórios</h2>
+      <p>
+        Aqui você encontra colares, pulseiras, brincos e acessórios modernos
+        para destacar seu estilo com elegância.
+      </p>
+      <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638" alt="Acessórios">
+    </section>
+
+    <section id="produtos" class="pagina">
+      <h2>Nossos Produtos</h2>
+
+      <div class="card">
+        <h3>Colar Dourado</h3>
+        <p>Elegante e delicado para qualquer ocasião.</p>
+      </div>
+
+      <div class="card">
+        <h3>Pulseira Premium</h3>
+        <p>Design sofisticado com acabamento brilhante.</p>
+      </div>
+
+      <div class="card">
+        <h3>Brincos Luxo</h3>
+        <p>Perfeitos para festas e eventos especiais.</p>
+      </div>
+    </section>
+
+    <section id="contato" class="pagina">
+      <h2>Contato</h2>
+      <p>Instagram: @glowacessorios</p>
+      <p>WhatsApp: (11) 99999-9999</p>
+      <p>Email: contato@glowacessorios.com</p>
+    </section>
+
+  </main>
+
+  <script>
+    function mostrarPagina(id) {
+      const paginas = document.querySelectorAll('.pagina');
+
+      paginas.forEach(function(pagina) {
+        pagina.classList.remove('ativa');
+      });
+
+      document.getElementById(id).classList.add('ativa');
+    }
+  </script>
+
+</body>
+</html>
